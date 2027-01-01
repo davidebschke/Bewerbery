@@ -76,6 +76,10 @@ unverändert. Varianten werden im Format des Originals gespeichert („Speichern
 der Bewerbung); PDF-Lebensläufe werden mit einer Anleitung zur Umwandlung in `.docx` abgelehnt. Das
 letzte Ergebnis bleibt nach einem Neustart erhalten.
 
+Vor dem Start siehst du ein Kostenbeispiel für alle drei Varianten und die Bewertung zusammen.
+Die tatsächlichen Kosten hängen von der Textlänge und dem
+[Anthropic-Tarif](https://platform.claude.com/docs/en/models/opus-5-5/overview) ab.
+
 Alle Daten bleiben **lokal** auf dem Rechner (`%APPDATA%/Bewerbery` unter Windows bzw.
 `~/.config/Bewerbery` unter Linux) – keine Cloud, kein Tracking. **Einzige Ausnahme ist die
 CV-Optimierung (Opt-in):** Nur wenn du in den Einstellungen unter „KI-Assistent“ deinen eigenen
@@ -322,6 +326,10 @@ gets noticeably longer. **The design is preserved:** only the text of existing p
 replaced; fonts, colours, tables, text boxes and images stay untouched. Variants are saved in the
 format of the original ("Save as …" or directly attached to the application); PDF CVs are rejected
 with instructions on converting them to `.docx`. The last result survives a restart.
+
+Before you start, a cost example covers all three variants and the assessment together.
+Actual costs depend on text length and
+[Anthropic pricing](https://platform.claude.com/docs/en/models/opus-5-5/overview).
 
 All data stays **local** on the machine (`%APPDATA%/Bewerbery` on Windows, or `~/.config/Bewerbery`
 on Linux) – no cloud, no tracking. **The only exception is the CV optimisation (opt-in):** only if

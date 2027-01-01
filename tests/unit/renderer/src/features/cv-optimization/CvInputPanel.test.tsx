@@ -39,6 +39,15 @@ function seed() {
 }
 
 describe('CvInputPanel', () => {
+  it('describes the total example cost before starting an optimization', async () => {
+    seed()
+    render(<Harness />)
+    const start = screen.getByRole('button', { name: 'Optimieren' })
+    expect(await screen.findByText(/Kostenbeispiel/)).toBeVisible()
+    expect(start).toHaveAccessibleDescription(/20[.]000 Eingabe- und 10[.]000 Ausgabetokens/)
+    expect(start).toHaveAccessibleDescription(/0,28 US-Dollar/)
+  })
+
   it('guides to the settings when no key is stored', async () => {
     seed()
     const onOpenSettings = vi.fn()

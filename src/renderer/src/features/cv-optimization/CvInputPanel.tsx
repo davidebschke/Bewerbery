@@ -152,7 +152,17 @@ export function CvInputPanel({ state, onOpenSettings }: CvInputPanelProps) {
             </Button>
           </div>
         )}
-        <Button variant="primary" onClick={state.start} disabled={!state.canStart}>
+        <p id="cv-cost" className="text-sm text-muted">
+          Kostenbeispiel für Claude Opus 5.5 (Januar 2027) · Bei insgesamt 20.000 Eingabe- und
+          10.000 Ausgabetokens kosten drei Varianten und die Bewertung zusammen rund 0,28 US-Dollar.
+          Je nach Textlänge und Tarif kann es mehr oder weniger sein.
+        </p>
+        <Button
+          variant="primary"
+          onClick={state.start}
+          disabled={!state.canStart}
+          aria-describedby="cv-cost"
+        >
           <Sparkles size={16} aria-hidden="true" /> Optimieren
         </Button>
       </div>

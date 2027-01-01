@@ -136,7 +136,9 @@ test('optimizes a cv and saves the variants in the original design', async () =>
   await expect(page.getByLabel('Text der Stellenanzeige')).toHaveValue(/React, TypeScript/)
 
   // 3. Optimieren mit Datenschutzhinweis
-  await page.getByRole('button', { name: 'Optimieren' }).click()
+  const start = page.getByRole('button', { name: 'Optimieren' })
+  await expect(start).toHaveAccessibleDescription(/Kostenbeispiel.*0,28 US-Dollar/)
+  await start.click()
   await page.getByRole('button', { name: 'Zustimmen und senden' }).click()
   await expect(
     page.getByRole('heading', { name: 'Frontend-Entwickler · Muster GmbH' }),
